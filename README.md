@@ -10,7 +10,7 @@ Users can communicate directly with property owners through the app, while trust
 
 4-Hager Salah Abdullah 
 
-5-Hussein Mohammad EL Yamany
+5-mohamed sobhi
 
 
 
@@ -25,8 +25,7 @@ Users can communicate directly with property owners through the app, while trust
 
 🖇️ project links
 
-UX research: https://www.figma.com/board/bd3mU7FcuZh5XqvCUObROo/Untitled?node-id=0-1&t=C4als8KBJ0IN2EXJ-1
+UX research:https://www.figma.com/board/xS8KYdR33lcVuHPMU6XtAH/%D8%A8%D9%8A%D8%A7%D8%AA-byat-?node-id=0-1&t=skmGYAR61O0zGHux-1 
 
-UI design: https://www.figma.com/board/bd3mU7FcuZh5XqvCUObROo/Untitled?node-id=0-1&t=C4als8KBJ0IN2EXJ-1
-
+UI design: https:https://www.figma.com/design/q0IDuk9EAZlr3f59I1julS/bayat-%D8%A8%D9%8A%D8%A7%D8%AA-?node-id=0-1&t=ZRaZf3q8uXwYLg6l-1 
 Behance case study:
